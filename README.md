@@ -138,3 +138,24 @@ Open the local URL displayed by Vite in your browser.
 This project demonstrates the use of location-based services, frontend and backend development, map integration and third-party APIs to solve a practical urban service discovery problem.
 
 **Developed as an MCA academic project.**
+
+
+## Screenshots
+
+### Desktop View
+![Desktop Screenshot](client/public/desktop-screenshot.png)
+
+### Mobile View
+![Mobile Screenshot](client/public/mobile-screenshot.png)
+
+## Technologies Used
+
+- React.js
+- Vite
+- Node.js
+- Express.js
+- MongoDB
+- Leaflet
+- OpenStreetMap
+- Geoapify API
+- Progressive Web App (PWA)
